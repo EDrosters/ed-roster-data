@@ -41,12 +41,6 @@
             "zone": "Green",
             "roles": [
               {
-                "role": "Consultants",
-                "names": [
-                  "Jack Li"
-                ]
-              },
-              {
                 "role": "Registrars",
                 "names": [
                   "Alex Burman (TS4 IC)"
