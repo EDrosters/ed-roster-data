@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 11:35 AEDT",
+  "updated_at": "2026-12-08 11:40 AEDT",
   "days": [
     {
       "date": "2026-12-08",
@@ -121,7 +121,7 @@
                 },
                 {
                   "role": "JMO",
-                  "name": "Deanna Ganci (PG1)",
+                  "name": "",
                   "pager": ""
                 },
                 {
@@ -398,7 +398,7 @@
                 },
                 {
                   "role": "JMO",
-                  "name": "Simone Stenner (PGY1)",
+                  "name": "+Megan Kent (PGY6)",
                   "pager": ""
                 },
                 {
@@ -418,7 +418,7 @@
               "entries": [
                 {
                   "role": "JMO",
-                  "name": "Megan Kent (PGY6)",
+                  "name": "",
                   "pager": ""
                 }
               ]
