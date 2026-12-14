@@ -95,12 +95,6 @@
             "zone": "SSU/HUB",
             "roles": [
               {
-                "role": "Consultants",
-                "names": [
-                  "Michelle Thornhill"
-                ]
-              },
-              {
                 "role": "Registrars",
                 "names": [
                   "Fiona MacDonald (u)"
@@ -124,6 +118,17 @@
                 "role": "JMO",
                 "names": [
                   "Max Drezga-Kleiminger (PGY3)"
+                ]
+              }
+            ]
+          },
+          {
+            "zone": "Unallocated",
+            "roles": [
+              {
+                "role": "Consultants",
+                "names": [
+                  "Michelle Thornhill"
                 ]
               }
             ]
@@ -205,8 +210,7 @@
               {
                 "role": "Registrars",
                 "names": [
-                  "Abbey Cartmell (u)",
-                  "Ahmed Al'khshali (TS3)"
+                  "Abbey Cartmell (u)"
                 ]
               },
               {
