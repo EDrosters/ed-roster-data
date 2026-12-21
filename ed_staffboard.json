@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:55 AEDT",
+  "updated_at": "2026-12-21 16:01 AEDT",
   "days": [
     {
       "date": "2026-12-21",
@@ -536,6 +536,11 @@
                   "pager": ""
                 },
                 {
+                  "role": "Registrar",
+                  "name": "",
+                  "pager": ""
+                },
+                {
                   "role": "JMO",
                   "name": "",
                   "pager": ""
@@ -548,6 +553,11 @@
                 {
                   "role": "Registrar",
                   "name": "Sophie Tighe (PEM)",
+                  "pager": ""
+                },
+                {
+                  "role": "Registrar",
+                  "name": "",
                   "pager": ""
                 },
                 {
