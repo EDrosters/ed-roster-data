@@ -109,7 +109,8 @@
                 "role": "JMO",
                 "names": [
                   "Ruvanya Mallikahewa (PGY1)",
-                  "Isabel Tsintsiper (PGY1)"
+                  "Isabel Tsintsiper (PGY1)",
+                  "~Declan O'Hare (PGY3)"
                 ]
               }
             ]
@@ -313,7 +314,7 @@
               {
                 "role": "JMO",
                 "names": [
-                  "Declan O'Hare (PGY3)"
+                  "Will Swansson (PGY3)"
                 ]
               }
             ]
@@ -330,7 +331,7 @@
               {
                 "role": "JMO",
                 "names": [
-                  "Stephenie Pillainayagam (ED PGY3)"
+                  "Rabia Ali (PGY4)"
                 ]
               }
             ]
@@ -348,7 +349,7 @@
                 "role": "JMO",
                 "names": [
                   "Deanna Ganci (PG1)",
-                  "Rabia Ali (PGY4)"
+                  "Greeshma Gopakumar"
                 ]
               }
             ]
@@ -359,7 +360,7 @@
               {
                 "role": "JMO",
                 "names": [
-                  "Will Swansson (PGY3)"
+                  "Ben Barzel"
                 ]
               }
             ]
@@ -703,12 +704,6 @@
                 "names": [
                   "Mark Aicken (TS3)"
                 ]
-              },
-              {
-                "role": "JMO",
-                "names": [
-                  "Rabia Ali (PGY4)"
-                ]
               }
             ]
           },
@@ -725,7 +720,7 @@
                 "role": "JMO",
                 "names": [
                   "Deanna Ganci (PG1)",
-                  "Declan O'Hare (PGY3)"
+                  "Rabia Ali (PGY4)"
                 ]
               }
             ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 17:01 AEDT",
+  "updated_at": "2026-12-21 17:05 AEDT",
   "days": [
     {
       "date": "2026-12-21",
@@ -206,7 +206,7 @@
                 },
                 {
                   "role": "HUB JMO",
-                  "name": "",
+                  "name": "+Declan O'Hare (PGY3)",
                   "pager": ""
                 }
               ]
@@ -562,7 +562,7 @@
                 },
                 {
                   "role": "JMO",
-                  "name": "Declan O'Hare (PGY3)",
+                  "name": "Will Swansson (PGY3)",
                   "pager": ""
                 }
               ]
@@ -577,7 +577,7 @@
                 },
                 {
                   "role": "JMO",
-                  "name": "Stephenie Pillainayagam (ED PGY3)",
+                  "name": "Rabia Ali (PGY4)",
                   "pager": ""
                 }
               ]
@@ -597,7 +597,7 @@
                 },
                 {
                   "role": "JMO",
-                  "name": "Rabia Ali (PGY4)",
+                  "name": "Greeshma Gopakumar",
                   "pager": ""
                 }
               ]
@@ -607,7 +607,7 @@
               "entries": [
                 {
                   "role": "JMO",
-                  "name": "Will Swansson (PGY3)",
+                  "name": "Ben Barzel",
                   "pager": ""
                 }
               ]
@@ -1187,7 +1187,7 @@
                 },
                 {
                   "role": "JMO",
-                  "name": "Rabia Ali (PGY4)",
+                  "name": "",
                   "pager": ""
                 }
               ]
@@ -1207,7 +1207,7 @@
                 },
                 {
                   "role": "JMO",
-                  "name": "Declan O'Hare (PGY3)",
+                  "name": "Rabia Ali (PGY4)",
                   "pager": ""
                 }
               ]
