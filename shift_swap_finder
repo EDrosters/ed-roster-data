@@ -446,8 +446,6 @@
   <div class="empty-state">Pick your name above to see your upcoming shifts.</div>
 </div>
 
-<div class="site-link"><a href="https://edrosters.com" target="_blank" rel="noopener">edrosters.com</a></div>
-
 <script>
 const DATA_URL = "https://edrosters.github.io/ed-roster-data/my_roster.json";
 let PEOPLE = [];
