@@ -409,6 +409,12 @@
             "zone": "Fast Track",
             "roles": [
               {
+                "role": "Consultants",
+                "names": [
+                  "Wei Lum"
+                ]
+              },
+              {
                 "role": "Registrars",
                 "names": [
                   "Niamh Rees (u)"
