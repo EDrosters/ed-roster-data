@@ -152,7 +152,6 @@
                   "Fiona MacDonald (u)",
                   "Niamh Rees (u)",
                   "Isaac Lee (TS4 IC)",
-                  "Natalia Evertsz (ICU)",
                   "Alfredo De Faria Freitas (TS1)"
                 ]
               },
@@ -240,6 +239,17 @@
                 "role": "JMO",
                 "names": [
                   "Calum Haggett (PGY4)"
+                ]
+              }
+            ]
+          },
+          {
+            "zone": "Unallocated",
+            "roles": [
+              {
+                "role": "Registrars",
+                "names": [
+                  "Natalia Evertsz (ICU)"
                 ]
               }
             ]
