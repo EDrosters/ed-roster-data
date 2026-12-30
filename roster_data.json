@@ -1,7 +1,7 @@
 {
   "panel1": {
     "date": "Wednesday 30 December",
-    "oncall": "Nicki Walsham",
+    "oncall": "George Plunkett",
     "comment": "",
     "shifts": [
       {
@@ -266,10 +266,6 @@
           [
             "FACEM on Call, 0430-0800",
             "Amy McAllister"
-          ],
-          [
-            "EPIC",
-            "Chloe Doran (EP)"
           ]
         ],
         "zones": [
@@ -343,6 +339,17 @@
                 "role": "JMO",
                 "names": [
                   "Stephenie Pillainayagam (ED PGY3)"
+                ]
+              }
+            ]
+          },
+          {
+            "zone": "Unallocated",
+            "roles": [
+              {
+                "role": "Registrars",
+                "names": [
+                  "Alison Huynh (TS4 IC)"
                 ]
               }
             ]
