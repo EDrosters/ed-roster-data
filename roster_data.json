@@ -242,17 +242,6 @@
                 ]
               }
             ]
-          },
-          {
-            "zone": "Unallocated",
-            "roles": [
-              {
-                "role": "Registrars",
-                "names": [
-                  "Natalia Evertsz (ICU)"
-                ]
-              }
-            ]
           }
         ]
       },
